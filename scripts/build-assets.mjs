@@ -12,7 +12,7 @@ const BLUE = "#36566B";
 
 const PHRASES = [
   "desenvolvedor full-stack",
-  "direção visual + código",
+  "UI/UX + código",
   "automação com IA",
   "web, mobile e dados",
   "regras antes de prompts",
@@ -124,7 +124,7 @@ function header({ display, mono }) {
   const paper = `M0,0 L${W},0 L${W},${edge.at(-1).split(",")[1]} L${edge.slice().reverse().join(" L")} Z`;
 
   const stampR = 78;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Fabrício Brito — desenvolvedor full-stack com direção visual">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Fabrício Brito — desenvolvedor full-stack &amp; UI/UX">
   <style>
     @font-face { font-family: "Bowlby One"; src: url(${display}) format("woff2"); }
     @font-face { font-family: "JetBrains Mono"; src: url(${mono}) format("woff2"); }

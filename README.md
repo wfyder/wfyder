@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://fabriciobr-portfolio.netlify.app/"><img src="assets/header.svg" width="100%" alt="Fabrício Brito — desenvolvedor full-stack com direção visual"></a>
+  <a href="https://fabriciobr-portfolio.netlify.app/"><img src="assets/header.svg" width="100%" alt="Fabrício Brito — desenvolvedor full-stack &amp; UI/UX"></a>
 </p>
 
 <p align="center">
-  <b>Desenvolvedor Full-Stack com Direção Visual</b><br>
+  <b>Desenvolvedor Full-Stack &amp; UI/UX</b><br>
   Salvador, BA · remoto · Ciência da Computação na UNIFACS
 </p>
 
@@ -16,7 +16,7 @@
 
 ---
 
-Transformo problemas de negócio em produtos digitais que unem engenharia e direção visual: experiências web e mobile, painéis orientados por dados e automações com IA.
+Transformo problemas de negócio em produtos digitais que unem engenharia e UI/UX: experiências web e mobile, painéis orientados por dados e automações com IA.
 
 Meu jeito de trabalhar: **o que dá para decidir vira regra explícita e testada, e a IA fica só com a linguagem.** Preço, permissão e pagamento não dependem de prompt; dependem de código, banco e teste.
 
@@ -35,6 +35,7 @@ Meu jeito de trabalhar: **o que dá para decidir vira regra explícita e testada
 - **Vazk Hub · operação, CRM & BI** — sistema interno em produção com 13 painéis e 9 serviços Node sobre PostgreSQL + PostgREST na AWS. Permissão decidida no banco (RPC + RLS), 110 migrações, 173 arquivos de teste e deploy conferido por sha256.
 - **[VoltSSA · mapa inteligente de recarga](https://voltssa.vercel.app/)** — mapa 3D dos eletropostos de Salvador com custo real minuto a minuto, rota que considera o relevo, fila com mutex e antifraude por geolocalização. Roda inteiro no navegador, com 60+ testes de regras puras.
 - **[Contágio Experience](https://contagioexperience.grupovazk.com.br/)** — ecossistema para evento empresarial: landing em WebGL, diagnóstico recalculado no servidor, ingressos, relatório em PDF e e-mail.
+- **[Synacut · suíte de vídeo local](https://github.com/wfyder/synacut)** — entra vídeo bruto, saem reels prontos: corte de silêncios, enquadramento 9:16 que segue o rosto (YuNet/ONNX), legenda com Whisper local e publicação em YouTube, Instagram e TikTok. Roteador como função pura e 750+ testes sem rede nem FFmpeg.
 - **Vazk Club** — app mobile de conexões e negócios entre membros, com QR Code, gamificação e sincronização em tempo real (React Native + Supabase).
 - **Dozer** e **Escada da IA** — diagnósticos ao vivo que combinam motor de regras e IA limitada por regras, com fila offline, painel de turma e PDF.
 
