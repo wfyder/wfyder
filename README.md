@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://fabriciobr-portfolio.netlify.app/"><img src="assets/header.svg" width="100%" alt="Fabrício Brito — desenvolvedor full-stack &amp; UI/UX"></a>
+  <a href="https://fabriciobr-portfolio.netlify.app/"><img src="assets/header.svg" width="100%" alt="Fabrício Brito — desenvolvedor full-stack, DevOps engineer &amp; UI/UX"></a>
 </p>
 
 <p align="center">
-  <b>Desenvolvedor Full-Stack &amp; UI/UX</b><br>
+  <b>Desenvolvedor Full-Stack · DevOps Engineer · UI/UX</b><br>
   Salvador, BA · remoto · Ciência da Computação na UNIFACS
 </p>
 
@@ -27,6 +27,7 @@ Meu jeito de trabalhar: **o que dá para decidir vira regra explícita e testada
 | **Interfaces digitais** | Sites e apps em que identidade visual, navegação e desempenho trabalham juntos. Componentes reutilizáveis, responsividade e acessibilidade. |
 | **Sistemas conectados** | Produtos internos com fluxos, permissões e dados. Modelagem, RLS, APIs e integrações. |
 | **Dados que orientam** | Diagnósticos, painéis e relatórios que viram decisão, com regras explícitas e IA onde agrega. |
+| **Infra & DevOps** | Do repositório ao ar: Docker, AWS (VM, Cognito, S3, Secrets Manager), ambientes separados de staging e produção, builds mobile na nuvem com EAS e publicação conferida por sha256 contra o que o servidor realmente serve. |
 | **Automação com contexto** | Fluxos que conectam WhatsApp, APIs e equipes, com memória, validação, CRM e passagem para atendimento humano. |
 
 ## Projetos em destaque
